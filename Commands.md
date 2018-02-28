@@ -4,5 +4,5 @@ Welcome to the jinxxybot commands!
 
 !help - sends you to the wiki
 
-!avatar - sends you the discord avatar
+!myavatar - sends you the discord avatar
 
