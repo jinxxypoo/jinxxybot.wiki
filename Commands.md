@@ -1,4 +1,4 @@
-Welcome to the jinxxybot wiki!
+Welcome to the jinxxybot commands!
 # Commands
 !desc - Shows a description
 
